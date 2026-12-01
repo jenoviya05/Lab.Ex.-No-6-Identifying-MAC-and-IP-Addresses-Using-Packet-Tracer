@@ -1,5 +1,5 @@
 # Ex. No: 6 Identifying MAC and IP Addresses Using Packet Tracer
-# Date:
+# Date: 30/11/2026
 ________________________________________
 # Objective
 To use Cisco Packet Tracer simulation mode to capture and analyze MAC and IP address information for both local and remote network communication.
@@ -14,6 +14,9 @@ ________________________________________
 •	The topology contains a local network (172.16.31.0/24) connected to a remote network (10.10.10.0/24) via a router.<br>
 •	Devices include PCs, switches, hub, and wireless AP.<br>
 (Insert screenshot of your Packet Tracer setup here)<br>
+
+<img width="1917" height="1078" alt="Screenshot 2026-11-25 174453" src="https://github.com/user-attachments/assets/bc146073-fdff-4f40-945d-5eadbfb6eb20" />
+
 ________________________________________
 # IP Addressing Table
 (Example – actual values from simulation)<br>
@@ -49,8 +52,23 @@ Switch1	000C:85CC:1DA7	00D0:D311:C788	N/A	N/A<br>
 ________________________________________
 # Output (Screenshots)
 •	PDU details for local communication<br>
+
+<img width="1742" height="1017" alt="1" src="https://github.com/user-attachments/assets/6df6122a-ade5-43fb-841e-832828e193b2" />
+
+<img width="1741" height="1011" alt="2" src="https://github.com/user-attachments/assets/62faad06-34b5-4dc7-b6ef-33ccf3c9cc34" />
+
 •	PDU details for remote communication<br>
+
+<img width="1741" height="1011" alt="3" src="https://github.com/user-attachments/assets/27d7c779-1d8f-4140-8e25-1aad5849b76b" />
+
+<img width="1471" height="857" alt="4" src="https://github.com/user-attachments/assets/edbc508a-3ddd-41a1-8ac7-d4c924b4a888" />
+
+
 •	Tables showing MAC/IP changes through each device<br>
+
+<img width="1572" height="902" alt="5" src="https://github.com/user-attachments/assets/d941404c-0874-4af1-a307-00a0faa073ea" />
+
+
 ________________________________________
 # Result
 Successfully captured and analyzed MAC and IP addresses for both local and remote communications. Verified that MAC addresses change at each hop while IP addresses remain constant from source to destination.
